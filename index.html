@@ -1,61 +1,54 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Salgateria Ferreira — Desde 2014 · Porto Ferreira/SP</title>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Salgateria Ferreira — Desde 2014 · Porto Ferreira/SP</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<canvas id="fundo"></canvas>
-<main>
-<header class="topo"><div class="logo">SALGATERIA FERREIRA<small>CILVANA · DESDE 2014</small></div><a class="btn-zap" href="https://wa.me/5519992713065">Pedir agora</a></header>
-<section class="hero">
-  <span class="selo">🥊 A coxinha campeã de Porto Ferreira!</span>
-  <h1>Salgados artesanais<br>desde 2014</h1>
-  <p>Feitos com carinho pela Cilvana, pra dividir com quem a gente ama. Cardápio de Natal aberto — encomende já! 🎄</p>
-  <img src="hero.webp" alt="Bandeja de coxinhas douradas da Salgateria Ferreira">
-</section>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="topo"><div class="logo">SALGATERIA FERREIRA<small>CILVANA · DESDE 2014</small></div><a class="btn" href="https://wa.me/5519992713065">Pedir agora</a></header>
+<section class="hero"><div class="hero-in">
+<div>
+<span class="selo">🥊 A coxinha campeã de Porto Ferreira!</span>
+<h1>Salgados<br>artesanais<br><span>desde 2014</span></h1>
+<p>Feitos com carinho pela Cilvana, pra dividir com quem a gente ama. Cardápio de Natal aberto — encomende já! 🎄</p>
+<div class="acoes"><a class="btn btn-branco" href="#cardapio">Ver cardápio de Natal</a><a class="btn btn-linha" href="https://wa.me/5519992713065">WhatsApp da loja</a></div>
+</div>
+<div class="foto"><img src="hero.webp" alt="Bandeja de coxinhas da Salgateria Ferreira"><div class="estrela">DESDE<br>2014</div></div>
+</div></section>
+<div class="faixa"><div class="trilho"><span>🥊 coxinha campeã</span><span>desde 2014</span><span>cardápio de Natal aberto</span><span>Porto Ferreira/SP</span><span>🥊 coxinha campeã</span><span>desde 2014</span><span>cardápio de Natal aberto</span><span>Porto Ferreira/SP</span><span>🥊 coxinha campeã</span><span>desde 2014</span><span>cardápio de Natal aberto</span><span>Porto Ferreira/SP</span><span>🥊 coxinha campeã</span><span>desde 2014</span><span>cardápio de Natal aberto</span><span>Porto Ferreira/SP</span></div></div>
 <section class="secao" id="cardapio">
-  <h2>Cardápio de Natal</h2>
-  <p class="sub">Escolha pelos números, monte o pedido e finalize no WhatsApp 👇</p>
-  <article class="item reveal" data-nome="Cento de Salgados Fritos" data-preco="85">
-      <span class="num">01</span><div class="info"><h3>Cento de Salgados Fritos</h3><p>Coxinha, risole, bolinha de queijo e mais — aprox. 1,2 kg.</p><strong>R$ 85,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-<article class="item reveal" data-nome="Cento de Salgados Assados" data-preco="95">
-      <span class="num">02</span><div class="info"><h3>Cento de Salgados Assados</h3><p>Esfiha, empada e enroladinho presunto e queijo.</p><strong>R$ 95,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-<article class="item reveal" data-nome="Coxinha de Brócolis, Bacon e Queijo" data-preco="9">
-      <span class="num">03</span><div class="info"><h3>Coxinha de Brócolis, Bacon e Queijo</h3><p>A famosa da casa, unidade grande.</p><strong>R$ 9,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-<article class="item reveal" data-nome="Panetone Trufado" data-preco="72">
-      <span class="num">04</span><div class="info"><h3>Panetone Trufado</h3><p>Recheio trufado generoso, aprox. 800 g.</p><strong>R$ 72,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-<article class="item reveal" data-nome="Bolo Matilda" data-preco="88">
-      <span class="num">05</span><div class="info"><h3>Bolo Matilda</h3><p>Chocolate intenso, o queridinho do Natal.</p><strong>R$ 88,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-<article class="item reveal" data-nome="Pavetone" data-preco="95">
-      <span class="num">06</span><div class="info"><h3>Pavetone</h3><p>Pavê de panetone em travessa, serve a família toda.</p><strong>R$ 95,00</strong></div>
-      <div class="controle"><button class="menos" aria-label="Diminuir">−</button><span class="qtd">0</span><button class="mais" aria-label="Adicionar">+</button></div>
-    </article>
-
+<h2>Cardápio de Natal</h2>
+<p class="sub">Escolha pelos números, monte o pedido e finalize no WhatsApp 👇</p>
+<article class="item reveal" data-nome="Cento de Salgados Fritos" data-preco="85">
+<div class="num">01</div>
+<div class="info"><h3>Cento de Salgados Fritos</h3><p>Coxinha, risole, bolinha de queijo e mais · aprox. 1,2 kg</p></div>
+<div class="lado"><strong>R$ 85</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article><article class="item reveal" data-nome="Cento de Salgados Assados" data-preco="95">
+<div class="num">02</div>
+<div class="info"><h3>Cento de Salgados Assados</h3><p>Esfiha, empada e enroladinho presunto e queijo</p></div>
+<div class="lado"><strong>R$ 95</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article><article class="item reveal" data-nome="Coxinha de Brócolis, Bacon e Queijo" data-preco="9">
+<div class="num">03</div>
+<div class="info"><h3>Coxinha de Brócolis, Bacon e Queijo</h3><p>A famosa da casa, unidade grande</p></div>
+<div class="lado"><strong>R$ 9</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article><article class="item reveal" data-nome="Panetone Trufado" data-preco="72">
+<div class="num">04</div>
+<div class="info"><h3>Panetone Trufado</h3><p>Recheio trufado generoso · aprox. 800 g</p></div>
+<div class="lado"><strong>R$ 72</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article><article class="item reveal" data-nome="Bolo Matilda" data-preco="88">
+<div class="num">05</div>
+<div class="info"><h3>Bolo Matilda</h3><p>Chocolate intenso, o queridinho do Natal</p></div>
+<div class="lado"><strong>R$ 88</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article><article class="item reveal" data-nome="Pavetone" data-preco="95">
+<div class="num">06</div>
+<div class="info"><h3>Pavetone</h3><p>Pavê de panetone em travessa, pra família toda</p></div>
+<div class="lado"><strong>R$ 95</strong>
+<div class="controle"><button class="menos">−</button><span class="qtd">0</span><button class="mais">+</button></div></div></article>
 </section>
-<section class="secao"><div class="sobre reveal">
-  <h2>Desde 2014 com você</h2>
-  <p>Há mais de 10 anos fazendo parte dos momentos de Porto Ferreira: festa, ceia, lanche da tarde e aquele salgadinho que abraça. Obrigado pela confiança! ❤️</p>
+<section class="secao" style="padding-top:0"><div class="sobre reveal">
+<h2>Mais de 10 anos com você</h2>
+<p>Fazendo parte dos momentos de Porto Ferreira: festa, ceia, lanche da tarde e aquele salgadinho que abraça. Obrigado pela confiança! ❤️</p>
 </div></section>
 <footer>Salgateria Ferreira · Porto Ferreira/SP · @salgateria_ferreira<br>Protótipo feito pela Kliq — preços ilustrativos, confirme com a loja.</footer>
-</main>
 <div id="barra"><span id="resumo"></span><a id="enviar" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a></div>
-<a class="zap" href="https://wa.me/5519992713065" target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm0-21.6C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6A11.7 11.7 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg></a>
-<script src="script.js"></script>
-</body>
-</html>
+<a class="zap" href="https://wa.me/5519992713065" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm0-21.6C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6A11.7 11.7 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg></a>
+<script src="script.js"></script></body></html>
